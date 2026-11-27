@@ -1,0 +1,5 @@
+# Text files are stored and checked out with LF everywhere.
+* text=auto eol=lf
+# The engine, its data and the benchmark are kept byte for byte: no conversion.
+v7/** -text
+data/** -text

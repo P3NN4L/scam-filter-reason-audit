@@ -1,0 +1,274 @@
+{
+ "seed": 42,
+ "k": 5,
+ "n_reps": 100,
+ "n_msgs": 72,
+ "n_spans_total": 249,
+ "metric": "per-type span recall@5: fraction of human spans of the type overlapping >=1 char with any mapped engine top-5 span (pooled across messages)",
+ "rules": {
+  "precedence": [
+   "url",
+   "threat",
+   "credential",
+   "payment",
+   "impersonation",
+   "other"
+  ],
+  "url_regex": "https?|www\\.|hxxps|[\\w-]+\\.(?:top|xyz|icu|vip|club|shop|live|com|net|org|hk|cn|ly|cc|co|io|me|info|mo|app|site|online|store|link)",
+  "keywords": {
+   "threat": [
+    "扣費",
+    "扣费",
+    "冻结",
+    "凍結",
+    "24小時",
+    "24小时",
+    "立即",
+    "逾期",
+    "否則",
+    "否则",
+    "frozen",
+    "freeze",
+    "immediately",
+    "lockout",
+    "suspend"
+   ],
+   "credential": [
+    "驗證碼",
+    "验证码",
+    "密码",
+    "密碼",
+    "身份",
+    "登入",
+    "otp",
+    "login",
+    "verify",
+    "identity",
+    "password"
+   ],
+   "payment": [
+    "轉賬",
+    "转账",
+    "匯款",
+    "汇款",
+    "fps",
+    "confirm",
+    "付款",
+    "transfer"
+   ],
+   "impersonation": [
+    "銀行",
+    "银行",
+    "公安",
+    "海關",
+    "海关",
+    "快遞",
+    "快递",
+    "老闆",
+    "老板",
+    "儿子",
+    "兒子",
+    "bank"
+   ]
+  },
+  "note": "Chinese keywords = the list fixed in advance + Traditional/Simplified variants; English words and extended TLDs were added after reading all 249 spans"
+ },
+ "distribution": {
+  "url": {
+   "spans": 106,
+   "msgs": 66
+  },
+  "threat": {
+   "spans": 50,
+   "msgs": 40
+  },
+  "credential": {
+   "spans": 51,
+   "msgs": 38
+  },
+  "payment": {
+   "spans": 11,
+   "msgs": 9
+  },
+  "impersonation": {
+   "spans": 3,
+   "msgs": 3
+  },
+  "other": {
+   "spans": 28,
+   "msgs": 21
+  }
+ },
+ "engines": {
+  "v7": {
+   "recall_by_type": {
+    "url": 0.4906,
+    "threat": 0.38,
+    "credential": 0.451,
+    "payment": 0.7273,
+    "impersonation": 0.3333,
+    "other": 0.4286
+   },
+   "null_random_by_type": {
+    "url": {
+     "mean": 0.6277,
+     "std": 0.034
+    },
+    "threat": {
+     "mean": 0.4522,
+     "std": 0.0556
+    },
+    "credential": {
+     "mean": 0.6359,
+     "std": 0.0515
+    },
+    "payment": {
+     "mean": 0.7409,
+     "std": 0.1124
+    },
+    "impersonation": {
+     "mean": 0.56,
+     "std": 0.3051
+    },
+    "other": {
+     "mean": 0.4043,
+     "std": 0.0814
+    }
+   },
+   "top5_hit_composition": {
+    "miss": 157,
+    "url": 96,
+    "credential": 47,
+    "threat": 27,
+    "other": 17,
+    "payment": 15,
+    "impersonation": 1
+   },
+   "hit_span_msgs_by_type": {
+    "url": [
+     "t1v2-001",
+     "t1v2-004",
+     "t1v2-006",
+     "t1v2-007",
+     "t1v2-008",
+     "t1v2-009",
+     "t1v2-010",
+     "t1v2-011",
+     "t1v2-012",
+     "t1v2-013",
+     "t1v2-015",
+     "t1v2-017",
+     "t1v2-021",
+     "t1v2-023",
+     "t1v2-024",
+     "t1v2-026",
+     "t1v2-027",
+     "t1v2-029",
+     "t1v2-030",
+     "t1v2-031",
+     "t1v2-032",
+     "t1v2-034",
+     "t1v2-035",
+     "t1v2-038",
+     "t1v2-039",
+     "t1v2-044",
+     "t1v2-046",
+     "t1v2-047",
+     "t1v2-049",
+     "t1v2-050",
+     "t1v2-051",
+     "t1v2-052",
+     "t1v2-054",
+     "t1v2-056",
+     "t1v2-057",
+     "t1v2-059",
+     "t1v2-060",
+     "t1v2-061",
+     "t1v2-062",
+     "t1v2-063",
+     "t1v2-064",
+     "t1v2-066",
+     "t1v2-067",
+     "t1v2-068",
+     "t1v2-069",
+     "t1v2-071",
+     "t1v2-072",
+     "t1v2-073"
+    ],
+    "credential": [
+     "t1v2-002",
+     "t1v2-003",
+     "t1v2-012",
+     "t1v2-014",
+     "t1v2-017",
+     "t1v2-018",
+     "t1v2-020",
+     "t1v2-022",
+     "t1v2-023",
+     "t1v2-025",
+     "t1v2-027",
+     "t1v2-028",
+     "t1v2-030",
+     "t1v2-034",
+     "t1v2-035",
+     "t1v2-051",
+     "t1v2-058",
+     "t1v2-059",
+     "t1v2-061",
+     "t1v2-062",
+     "t1v2-066",
+     "t1v2-070",
+     "t1v2-072"
+    ],
+    "other": [
+     "t1v2-003",
+     "t1v2-006",
+     "t1v2-007",
+     "t1v2-011",
+     "t1v2-015",
+     "t1v2-016",
+     "t1v2-019",
+     "t1v2-039",
+     "t1v2-042",
+     "t1v2-054",
+     "t1v2-071",
+     "t1v2-073"
+    ],
+    "threat": [
+     "t1v2-005",
+     "t1v2-008",
+     "t1v2-019",
+     "t1v2-021",
+     "t1v2-033",
+     "t1v2-036",
+     "t1v2-039",
+     "t1v2-041",
+     "t1v2-042",
+     "t1v2-045",
+     "t1v2-046",
+     "t1v2-048",
+     "t1v2-049",
+     "t1v2-051",
+     "t1v2-053",
+     "t1v2-055",
+     "t1v2-059",
+     "t1v2-065",
+     "t1v2-068"
+    ],
+    "payment": [
+     "t1v2-005",
+     "t1v2-006",
+     "t1v2-010",
+     "t1v2-024",
+     "t1v2-031",
+     "t1v2-036",
+     "t1v2-037",
+     "t1v2-060"
+    ],
+    "impersonation": [
+     "t1v2-068"
+    ]
+   }
+  }
+ }
+}

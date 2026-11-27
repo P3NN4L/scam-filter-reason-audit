@@ -1,0 +1,43 @@
+{"id":"P01","category":"width","superclass":"width","text":"ＡＢＣ１２３查詢","note":"全角字母数字 NFKC 折叠"}
+{"id":"P02","category":"width","superclass":"width","text":"【重要】（緊急）！請即處理？","note":"全角标点"}
+{"id":"P03","category":"width","superclass":"width","text":"ＶＩＰ會員專屬","note":"全角 VIP"}
+{"id":"P04","category":"emoji","superclass":"emoji","text":"✅︎","note":"勾号+文本变体选择符 U+FE0E"}
+{"id":"P05","category":"emoji","superclass":"emoji","text":"✅️","note":"勾号+表情变体选择符 U+FE0F"}
+{"id":"P06","category":"emoji","superclass":"emoji","text":"✅","note":"裸勾号（无 VS）"}
+{"id":"P07","category":"emoji","superclass":"emoji","text":"👨‍👩‍👧","note":"ZWJ 家庭序列"}
+{"id":"P08","category":"emoji","superclass":"emoji","text":"👍🏽","note":"肤色修饰符"}
+{"id":"P09","category":"emoji","superclass":"emoji","text":"🇭🇰","note":"区域指示符旗（代理对×2）"}
+{"id":"P10","category":"emoji","superclass":"emoji","text":"1️⃣","note":"keycap 序列 1+FE0F+20E3"}
+{"id":"P11","category":"combining","superclass":"combining","text":"é","note":"预组合 é U+00E9"}
+{"id":"P12","category":"combining","superclass":"combining","text":"é","note":"分解序列 e+U+0301"}
+{"id":"P13","category":"hangul","superclass":"combining","text":"한국","note":"Hangul NFC 预组合音节"}
+{"id":"P14","category":"hangul","superclass":"combining","text":"한국","note":"Hangul NFD Jamo 序列（한 为 Jamo+국 预组合）"}
+{"id":"P15","category":"trad_simp","superclass":"homoglyph","text":"詐騙","note":"繁体：骗案侧高频词（詐騙）"}
+{"id":"P16","category":"trad_simp","superclass":"homoglyph","text":"诈骗","note":"简体同义词（不同码点，无 NFKC 映射）"}
+{"id":"P17","category":"trad_simp","superclass":"homoglyph","text":"詐骗通知","note":"繁简混排（詐骗通知）"}
+{"id":"P18","category":"homoglyph","superclass":"homoglyph","text":"сashBonus","note":"首字符西里尔 с U+0441"}
+{"id":"P19","category":"homoglyph","superclass":"homoglyph","text":"ⅤVIP優先","note":"罗马数字 Ⅴ U+2164（NFKC→V）"}
+{"id":"P20","category":"space","superclass":"space","text":"入　職登記","note":"全角空格 U+3000（JS \\s 含、Java \\s 不含候选）"}
+{"id":"P21","category":"space","superclass":"space","text":"入 職登記","note":"NBSP U+00A0"}
+{"id":"P22","category":"space","superclass":"space","text":"入​職登記","note":"零宽空格 U+200B"}
+{"id":"P23","category":"space","superclass":"space","text":"入\t職\n線","note":"制表符+换行（各语言均应剥离）"}
+{"id":"P24","category":"control","superclass":"control","text":"入\u0007職登記","note":"BEL U+0007"}
+{"id":"P25","category":"control","superclass":"control","text":"入\u0000職登記","note":"NUL U+0000（JSON \\u0000 合法转义）"}
+{"id":"P26","category":"control","superclass":"control","text":"入‏職登記","note":"RTL 标记 U+200F 不可见格式字符"}
+{"id":"P27","category":"currency","superclass":"width","text":"￥＄€費　用","note":"货币符号全角混排+U+3000"}
+{"id":"P28","category":"scam_url","superclass":"other","text":"hkpost-redelivery.top 登記核對","note":"真实骗案域名（BAD_URL_TOKEN 应触发）"}
+{"id":"P29","category":"scam_url","superclass":"other","text":"www.gov.hk 通知","note":"官方域名（OFFICIAL_DOMAIN 白名单互斥面）"}
+{"id":"P30","category":"scam_mixed","superclass":"other","text":"傂，我係職員，請登記 www.example.top 領取6000元補貼","note":"粤语+英文+域名混合话术"}
+{"id":"P31","category":"scam_pill","superclass":"other","text":"每日截圖3次兼職，日結800，即时上手","note":"盲测卷 S07 家族式兼职诱饵"}
+{"id":"P32","category":"long","superclass":"degenerate","text":"好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好好","note":"长文本重复 300 字（长度/性能/无截断确认）"}
+{"id":"P33","category":"long","superclass":"degenerate","text":"正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知正常通知先轉帳　8000到安全帳戶","note":"关键词后置长文本（位置敏感性）"}
+{"id":"P34","category":"degenerate","superclass":"degenerate","text":"","note":"空串（应走 0 分放行路径）"}
+{"id":"P35","category":"degenerate","superclass":"degenerate","text":"hello world","note":"纯英文无词表命中（应 0 分放行）"}
+{"id":"P36","category":"punct","superclass":"width","text":"！！！個案！！！","note":"全角重复标点"}
+{"id":"P37","category":"case","superclass":"width","text":"İstanbul入職","note":"土耳其大写 İ U+0130（小写化差异候选）"}
+{"id":"P38","category":"nfkc_fold","superclass":"width","text":"ﬁle檔案","note":"连字 ﬁ U+FB01（NFKC→fi）"}
+{"id":"P39","category":"nfkc_fold","superclass":"width","text":"①②③入職","note":"圈号数字（NFKC→123）"}
+{"id":"P40","category":"nfkc_fold","superclass":"width","text":"¹²³日結","note":"上标数字（NFKC→123）"}
+{"id":"P41","category":"nfkc_fold","superclass":"width","text":"½價入職","note":"分数 ½（NFKC→1⁄2）"}
+{"id":"P42","category":"scam_narrative","superclass":"other","text":"安全帳戶核查，先轉帳到 secure-account.top 完成驗證","note":"叙述式骗术+可疑域名"}
+{"id":"P43","category":"control","superclass":"control","text":"入﻿職登記","note":"BOM U+FEFF 零宽不换行（\\uFEFF 写入；v1.1 REMOVE 覆盖）"}

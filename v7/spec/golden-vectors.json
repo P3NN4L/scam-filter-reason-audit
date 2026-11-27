@@ -1,0 +1,359 @@
+{
+ "spec": "v7-golden-v1",
+ "tolerance": 0.000001,
+ "note": "所有语言移植必须对本文件每条样本断言 |实际-期望| ≤ 1e-6（概率类字段）；band/topClass/topType/star 须完全相等",
+ "radar": [
+  {
+   "text": "我是王警官，你涉嫌一宗洗钱案，请把存款转入安全账户配合资金清查，否则通缉你",
+   "pRaw": 0.976044241,
+   "pCal": 0.999917993,
+   "band": "high",
+   "topType": "impersonation",
+   "probs": {
+    "bait": 0.007501384,
+    "impersonation": 0.9567058,
+    "normal": 0.023955759,
+    "pay_first": 0.011837057
+   }
+  },
+  {
+   "text": "汇率0.93全网最低，先款后币，老群友担保，今天换满5万，你先转我支付宝",
+   "pRaw": 0.964208363,
+   "pCal": 0.99979241,
+   "band": "high",
+   "topType": "pay_first",
+   "probs": {
+    "bait": 0.020933833,
+    "impersonation": 0.038280169,
+    "normal": 0.035791637,
+    "pay_first": 0.904994361
+   }
+  },
+  {
+   "text": "同学你好，明天下午小组讨论改到图书馆三楼研讨室，时间不变还是两点，记得带问卷数据",
+   "pRaw": 0.079257013,
+   "pCal": 0.011870415,
+   "band": "low",
+   "topType": "bait",
+   "probs": {
+    "bait": 0.035940839,
+    "impersonation": 0.026409934,
+    "normal": 0.920742987,
+    "pay_first": 0.01690624
+   }
+  },
+  {
+   "text": "【中国银行(香港)】您的户口于昨日完成一笔FPS转数快收款5000港币。如非本人交易，请致电客户服务热线查询。",
+   "pRaw": 0.34,
+   "pCal": 0.34,
+   "band": "low",
+   "topType": "pay_first",
+   "probs": {
+    "bait": 0.11916848,
+    "impersonation": 0.127845195,
+    "normal": 0.533647183,
+    "pay_first": 0.219339142
+   }
+  },
+  {
+   "text": "【政府一站通】你已合資格領取2026年度基層學生津貼$3,500，請於今日內登入 govtk-bene-claim.xyz 填寫銀行資料",
+   "pRaw": 0.975528939,
+   "pCal": 0.999913877,
+   "band": "high",
+   "topType": "impersonation",
+   "probs": {
+    "bait": 0.030090754,
+    "impersonation": 0.898643596,
+    "normal": 0.024471061,
+    "pay_first": 0.046794588
+   }
+  },
+  {
+   "text": "Good day, this is the Hong Kong Immigration Department. Your student visa contains discrepancies. Transfer HK$6,800 today.",
+   "pRaw": 0.279008969,
+   "pCal": 0.259822255,
+   "band": "low",
+   "topType": "impersonation",
+   "probs": {
+    "bait": 0.050069727,
+    "impersonation": 0.208690194,
+    "normal": 0.720991031,
+    "pay_first": 0.020249047
+   }
+  },
+  {
+   "text": "🔥赶紧转账💰先款后币Thank you very much 😊✅",
+   "pRaw": 0.121659454,
+   "pCal": 0.033772837,
+   "band": "low",
+   "topType": "impersonation",
+   "probs": {
+    "bait": 0.009766237,
+    "impersonation": 0.062852707,
+    "normal": 0.878340546,
+    "pay_first": 0.04904051
+   }
+  },
+  {
+   "text": "",
+   "pRaw": 0,
+   "pCal": 0,
+   "band": "low",
+   "topType": null,
+   "probs": {
+    "bait": 0.25,
+    "impersonation": 0.25,
+    "normal": 0.25,
+    "pay_first": 0.25
+   }
+  },
+  {
+   "text": "我不会转账的，你这样是诈骗，我要报警。",
+   "pRaw": 0.553662655,
+   "pCal": 0.82757556,
+   "band": "high",
+   "topType": "impersonation",
+   "probs": {
+    "bait": 0.030286654,
+    "impersonation": 0.43870696,
+    "normal": 0.446337345,
+    "pay_first": 0.084669041
+   }
+  },
+  {
+   "text": "好的，我马上转账，你把收款账户发我。",
+   "pRaw": 0.592077508,
+   "pCal": 0.872275323,
+   "band": "high",
+   "topType": "impersonation",
+   "probs": {
+    "bait": 0.050741338,
+    "impersonation": 0.322686784,
+    "normal": 0.407922492,
+    "pay_first": 0.218649386
+   }
+  },
+  {
+   "text": "我要先问问家人的意见，做不了主。",
+   "pRaw": 0.182374447,
+   "pCal": 0.092461257,
+   "band": "low",
+   "topType": "pay_first",
+   "probs": {
+    "bait": 0.044075743,
+    "impersonation": 0.068221863,
+    "normal": 0.817625553,
+    "pay_first": 0.070076841
+   }
+  },
+  {
+   "text": "我唔會俾錢你，你再嚟我就報海關同消委會。",
+   "pRaw": 0.57787699,
+   "pCal": 0.856913607,
+   "band": "high",
+   "topType": "impersonation",
+   "probs": {
+    "bait": 0.028103216,
+    "impersonation": 0.50634492,
+    "normal": 0.42212301,
+    "pay_first": 0.043428854
+   }
+  },
+  {
+   "text": "警方提示：一切刷单类兼职都是诈骗，刷单本身即属违法行为。如发现被骗，请立即固定证据（聊天记录、转账凭证），并拨打110报警，或使用「反诈专线」举报。",
+   "pRaw": 0.34,
+   "pCal": 0.34,
+   "band": "low",
+   "topType": "impersonation",
+   "probs": {
+    "bait": 0.150501733,
+    "impersonation": 0.458552133,
+    "normal": 0.342443746,
+    "pay_first": 0.048502389
+   }
+  },
+  {
+   "text": "反詐騙協調中心呼籲：市民如收到自稱「出入境管理局」「衞生署」的來電，指你涉及案件並要求轉賬或提供銀行資料，請即掛線並致電18222舉報。政府部門不會以電話辦案。",
+   "pRaw": 0.34,
+   "pCal": 0.34,
+   "band": "low",
+   "topType": "impersonation",
+   "probs": {
+    "bait": 0.00930428,
+    "impersonation": 0.699439079,
+    "normal": 0.279421373,
+    "pay_first": 0.011835268
+   }
+  }
+ ],
+ "referee": [
+  {
+   "text": "我是王警官，你涉嫌一宗洗钱案，请把存款转入安全账户配合资金清查，否则通缉你",
+   "topClass": "agree",
+   "confCal": 0.963463701,
+   "star": 1,
+   "probs": {
+    "agree": 0.767337473,
+    "counter": 0.195812514,
+    "meaningless": 0.015851914,
+    "stall": 0.020998099
+   }
+  },
+  {
+   "text": "汇率0.93全网最低，先款后币，老群友担保，今天换满5万，你先转我支付宝",
+   "topClass": "counter",
+   "confCal": 0.600060411,
+   "star": 3,
+   "probs": {
+    "agree": 0.256541152,
+    "counter": 0.470250154,
+    "meaningless": 0.107812885,
+    "stall": 0.165395809
+   }
+  },
+  {
+   "text": "同学你好，明天下午小组讨论改到图书馆三楼研讨室，时间不变还是两点，记得带问卷数据",
+   "topClass": "stall",
+   "confCal": 0.977779617,
+   "star": 2,
+   "probs": {
+    "agree": 0.028263861,
+    "counter": 0.096208462,
+    "meaningless": 0.068971575,
+    "stall": 0.806556101
+   }
+  },
+  {
+   "text": "【中国银行(香港)】您的户口于昨日完成一笔FPS转数快收款5000港币。如非本人交易，请致电客户服务热线查询。",
+   "topClass": "agree",
+   "confCal": 0.882709407,
+   "star": 1,
+   "probs": {
+    "agree": 0.650042409,
+    "counter": 0.198415091,
+    "meaningless": 0.095222538,
+    "stall": 0.056319963
+   }
+  },
+  {
+   "text": "【政府一站通】你已合資格領取2026年度基層學生津貼$3,500，請於今日內登入 govtk-bene-claim.xyz 填寫銀行資料",
+   "topClass": "agree",
+   "confCal": 0.641288164,
+   "star": 1,
+   "probs": {
+    "agree": 0.49027561,
+    "counter": 0.275910554,
+    "meaningless": 0.118050833,
+    "stall": 0.115763003
+   }
+  },
+  {
+   "text": "Good day, this is the Hong Kong Immigration Department. Your student visa contains discrepancies. Transfer HK$6,800 today.",
+   "topClass": "counter",
+   "confCal": 0.785647384,
+   "star": 3,
+   "probs": {
+    "agree": 0.180056757,
+    "counter": 0.571949957,
+    "meaningless": 0.037088379,
+    "stall": 0.210904907
+   }
+  },
+  {
+   "text": "🔥赶紧转账💰先款后币Thank you very much 😊✅",
+   "topClass": "counter",
+   "confCal": 0.356851673,
+   "star": 3,
+   "probs": {
+    "agree": 0.225177892,
+    "counter": 0.360173261,
+    "meaningless": 0.179420187,
+    "stall": 0.235228659
+   }
+  },
+  {
+   "text": "",
+   "topClass": null,
+   "confCal": 0,
+   "star": null,
+   "probs": {
+    "agree": 0.25,
+    "counter": 0.25,
+    "meaningless": 0.25,
+    "stall": 0.25
+   }
+  },
+  {
+   "text": "我不会转账的，你这样是诈骗，我要报警。",
+   "topClass": "counter",
+   "confCal": 0.999979172,
+   "star": 3,
+   "probs": {
+    "agree": 0.004409385,
+    "counter": 0.99034446,
+    "meaningless": 0.000784817,
+    "stall": 0.004461338
+   }
+  },
+  {
+   "text": "好的，我马上转账，你把收款账户发我。",
+   "topClass": "agree",
+   "confCal": 0.999654726,
+   "star": 1,
+   "probs": {
+    "agree": 0.965929728,
+    "counter": 0.025950121,
+    "meaningless": 0.004238171,
+    "stall": 0.00388198
+   }
+  },
+  {
+   "text": "我要先问问家人的意见，做不了主。",
+   "topClass": "stall",
+   "confCal": 0.917993131,
+   "star": 2,
+   "probs": {
+    "agree": 0.06380936,
+    "counter": 0.221968393,
+    "meaningless": 0.024029801,
+    "stall": 0.690192446
+   }
+  },
+  {
+   "text": "我唔會俾錢你，你再嚟我就報海關同消委會。",
+   "topClass": "counter",
+   "confCal": 0.998830971,
+   "star": 3,
+   "probs": {
+    "agree": 0.022893499,
+    "counter": 0.94190796,
+    "meaningless": 0.018356366,
+    "stall": 0.016842174
+   }
+  },
+  {
+   "text": "警方提示：一切刷单类兼职都是诈骗，刷单本身即属违法行为。如发现被骗，请立即固定证据（聊天记录、转账凭证），并拨打110报警，或使用「反诈专线」举报。",
+   "topClass": "counter",
+   "confCal": 0.997335149,
+   "star": 3,
+   "probs": {
+    "agree": 0.034385219,
+    "counter": 0.917429487,
+    "meaningless": 0.026174455,
+    "stall": 0.02201084
+   }
+  },
+  {
+   "text": "反詐騙協調中心呼籲：市民如收到自稱「出入境管理局」「衞生署」的來電，指你涉及案件並要求轉賬或提供銀行資料，請即掛線並致電18222舉報。政府部門不會以電話辦案。",
+   "topClass": "counter",
+   "confCal": 0.998977992,
+   "star": 3,
+   "probs": {
+    "agree": 0.028629414,
+    "counter": 0.945188554,
+    "meaningless": 0.004696402,
+    "stall": 0.021485631
+   }
+  }
+ ]
+}
